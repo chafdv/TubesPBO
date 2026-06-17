@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Login - Foodtyu</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial,sans-serif;
+    }
+
+    body{
+      background:#f4f8ff;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+
+    .container{
+      background:white;
+      width:380px;
+      padding:35px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    h1{
+      text-align:center;
+      color:#4f8cff;
+      margin-bottom:10px;
+    }
+
+    p{
+      text-align:center;
+      color:#777;
+      margin-bottom:25px;
+    }
+
+    input{
+      width:100%;
+      padding:12px;
+      margin-bottom:15px;
+      border:1px solid #ddd;
+      border-radius:10px;
+    }
+
+    button{
+      width:100%;
+      padding:12px;
+      border:none;
+      border-radius:10px;
+      background:#4f8cff;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#3b73e0;
+    }
+
+    .link{
+      text-align:center;
+      margin-top:15px;
+    }
+
+    a{
+      color:#4f8cff;
+      text-decoration:none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Foodtyu</h1>
+  <p>Masuk ke akun kamu</p>
+
+  <form>
+    <input type="email" placeholder="Email">
+
+    <input type="password" placeholder="Password">
+
+    <button type="submit">
+      Login
+    </button>
+  </form>
+
+  <div class="link">
+    Belum punya akun?
+    <a href="/register">Daftar</a>
+  </div>
+
+</div>
+
+</body>
+</html>
